@@ -1,7 +1,15 @@
 # shibuya-page
 
 A [Sphinx](https://www.sphinx-doc.org/) theme: [Shibuya](https://shibuya.lepture.com/), laid out as
-a sheet of paper on a desk, in the colors of the read-the-docs or alabaster themes. It's a child
+a sheet of paper on a desk, in the colors of the read-the-docs or alabaster themes.
+
+## examples 
+
+* scikit-rf - https://scikit-rf.readthedocs.io/en/latest/
+* kigndon - https://kingdon.readthedocs.io/en/stable/
+
+## details
+It's a child
 theme, so every Shibuya option still works.
 
 It adds:
